@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Books | ScholarLib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>Scholar</span>Lib</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav class="navbar" id="navbar">
+    <a href="index.html">Home</a>
+    <a href="books.html">All Books</a>
+    <a href="teachers.html">Teacher List</a>
+    <a href="favourites.html">Favourite Books</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="about.html">About</a>
+    <a href="admin.html">Admin Panel</a>
+    <a class="login-link" href="login.html">Login / Sign In</a>
+    <a class="signup-link" href="signup.html">Sign Up</a>
+  </nav>
+</header>
+
+<section class="page-hero"><h1>All Books</h1><p>Browse English and Russian books from different academic and literature categories.</p></section>
+<section class="section">
+  <div class="toolbar">
+    <input class="input" id="searchBook" onkeyup="filterBooks()" placeholder="Search by title, author, or category">
+    <select id="languageFilter" onchange="filterBooks()">
+      <option>All</option><option>English</option><option>Russian</option>
+    </select>
+  </div>
+  <div id="bookList" class="book-grid"></div>
+</section>
+
+<footer class="footer">
+  <div>
+    <h3>ScholarLib</h3>
+    <p>A role-based school and college library management website for students, teachers, and administrators.</p>
+  </div>
+  <div>
+    <p>© 2026 ScholarLib. Designed for academic demonstration.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | ScholarLib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>Scholar</span>Lib</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav class="navbar" id="navbar">
+    <a href="index.html">Home</a>
+    <a href="books.html">All Books</a>
+    <a href="teachers.html">Teacher List</a>
+    <a href="favourites.html">Favourite Books</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="about.html">About</a>
+    <a href="admin.html">Admin Panel</a>
+    <a class="login-link" href="login.html">Login / Sign In</a>
+    <a class="signup-link" href="signup.html">Sign Up</a>
+  </nav>
+</header>
+
+<section class="page-hero"><h1>Admin Panel</h1><p>Role-based management area for controlling books, students, teachers, requests, and access levels.</p></section>
+<section class="section dashboard">
+  <aside class="sidebar">
+    <button class="active" data-panel="overview" onclick="showPanel('overview')">Dashboard Overview</button>
+    <button data-panel="roles" onclick="showPanel('roles')">Role Management</button>
+    <button data-panel="requests" onclick="showPanel('requests')">Issue Requests</button>
+    <button data-panel="inventory" onclick="showPanel('inventory')">Book Inventory</button>
+  </aside>
+  <main class="panel">
+    <div id="overview" class="admin-section">
+      <h2>Library Dashboard</h2>
+      <div class="grid" style="margin-top:20px">
+        <div class="card"><h3>Total Books</h3><p style="font-size:34px;font-weight:900;color:#1f3c88">30</p></div>
+        <div class="card"><h3>Issued Books</h3><p style="font-size:34px;font-weight:900;color:#d64545">8</p></div>
+        <div class="card"><h3>Pending Requests</h3><p style="font-size:34px;font-weight:900;color:#f0b429">5</p></div>
+      </div>
+      <div class="notice">Admin can approve book issue requests, manage return dates, add books, and control student or teacher access.</div>
+    </div>
+    <div id="roles" class="admin-section" style="display:none">
+      <h2>Role-Based Access Control</h2>
+      <div class="table-wrap"><table><tr><th>Role</th><th>Access Permission</th><th>Limit</th></tr>
+      <tr><td>Student</td><td>Browse books, add favourites, wishlist, request issue</td><td>Cannot delete or edit books</td></tr>
+      <tr><td>Teacher</td><td>Recommend books, view student reading support, suggest resources</td><td>Cannot manage all users</td></tr>
+      <tr><td>Admin</td><td>Full control over books, users, roles, issue and return records</td><td>Protected admin access</td></tr>
+      </table></div>
+    </div>
+    <div id="requests" class="admin-section" style="display:none">
+      <h2>Book Issue Requests</h2>
+      <div class="table-wrap"><table><tr><th>Student</th><th>Book</th><th>Status</th><th>Action</th></tr>
+      <tr><td>Rahim Ahmed</td><td>Clean Code</td><td>Pending</td><td><button class="small-btn">Approve</button><button class="small-btn">Reject</button></td></tr>
+      <tr><td>Maria Ivanova</td><td>Преступление и наказание</td><td>Approved</td><td><button class="small-btn">Return</button></td></tr>
+      <tr><td>John Smith</td><td>Artificial Intelligence: A Modern Approach</td><td>Pending</td><td><button class="small-btn">Approve</button><button class="small-btn">Reject</button></td></tr>
+      </table></div>
+    </div>
+    <div id="inventory" class="admin-section" style="display:none">
+      <h2>Inventory Management</h2>
+      <p>Admin can add new books, update availability, remove damaged books, and track issued copies.</p>
+      <div class="notice">Future database fields: Book ID, ISBN, Title, Author, Category, Language, Shelf Number, Quantity, Available Copies.</div>
+    </div>
+  </main>
+</section>
+
+<footer class="footer">
+  <div>
+    <h3>ScholarLib</h3>
+    <p>A role-based school and college library management website for students, teachers, and administrators.</p>
+  </div>
+  <div>
+    <p>© 2026 ScholarLib. Designed for academic demonstration.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

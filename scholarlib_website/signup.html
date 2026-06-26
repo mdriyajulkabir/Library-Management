@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | ScholarLib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>Scholar</span>Lib</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav class="navbar" id="navbar">
+    <a href="index.html">Home</a>
+    <a href="books.html">All Books</a>
+    <a href="teachers.html">Teacher List</a>
+    <a href="favourites.html">Favourite Books</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="about.html">About</a>
+    <a href="admin.html">Admin Panel</a>
+    <a class="login-link" href="login.html">Login / Sign In</a>
+    <a class="signup-link" href="signup.html">Sign Up</a>
+  </nav>
+</header>
+
+<section class="page-hero"><h1>Sign Up</h1><p>Create a student or teacher account request.</p></section>
+<form class="form-box" onsubmit="signupDemo(event)">
+  <label>Full Name</label><input class="input" type="text" placeholder="Enter full name" required>
+  <label>Email</label><input class="input" type="email" placeholder="Enter email" required>
+  <label>User Type</label><select class="input"><option>Student</option><option>Teacher</option></select>
+  <label>Password</label><input class="input" type="password" placeholder="Create password" required>
+  <button class="btn" type="submit">Submit Registration</button>
+</form>
+
+<footer class="footer">
+  <div>
+    <h3>ScholarLib</h3>
+    <p>A role-based school and college library management website for students, teachers, and administrators.</p>
+  </div>
+  <div>
+    <p>© 2026 ScholarLib. Designed for academic demonstration.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

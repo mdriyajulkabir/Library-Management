@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | ScholarLib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>Scholar</span>Lib</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav class="navbar" id="navbar">
+    <a href="index.html">Home</a>
+    <a href="books.html">All Books</a>
+    <a href="teachers.html">Teacher List</a>
+    <a href="favourites.html">Favourite Books</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="about.html">About</a>
+    <a href="admin.html">Admin Panel</a>
+    <a class="login-link" href="login.html">Login / Sign In</a>
+    <a class="signup-link" href="signup.html">Sign Up</a>
+  </nav>
+</header>
+
+<section class="page-hero"><h1>Login / Sign In</h1><p>Select a role to view the role-based dashboard concept.</p></section>
+<form class="form-box" onsubmit="loginDemo(event)">
+  <label>Email</label><input class="input" type="email" placeholder="student@school.edu" required>
+  <label>Password</label><input class="input" type="password" placeholder="Enter password" required>
+  <label>Login Role</label>
+  <select id="role" class="input"><option>Student</option><option>Teacher</option><option>Admin</option></select>
+  <button class="btn" type="submit">Sign In</button>
+  <p style="margin-top:16px">New user? <a href="signup.html" style="color:#1f3c88;font-weight:800">Create account</a></p>
+</form>
+
+<footer class="footer">
+  <div>
+    <h3>ScholarLib</h3>
+    <p>A role-based school and college library management website for students, teachers, and administrators.</p>
+  </div>
+  <div>
+    <p>© 2026 ScholarLib. Designed for academic demonstration.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
